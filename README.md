@@ -1,6 +1,6 @@
 <br clear="both">
 
-<h2 data-importer="text" align="left">◎ /sys/net/eth0/security/<br>└── intrusion.log<br>    ─────────────────────────────────────────────────────────────────<br> O caos não representa ausência de ordem, apenas uma arquitetura que a lógica ainda não conseguiu compreender por completo<br> ─────────────────────────────────────────────────────────</h2>
+<h2 data-importer="text" align="left">◎ /sys/net/eth0/security/<br>└── intrusion.log<br>    ──────────────────────────────────────────────────────────────────<br> O caos não representa ausência de ordem, apenas uma arquitetura que a lógica ainda não conseguiu compreender por completo<br> ─────────────────────────────────────────────────────────</h2>
 
 ###
 
