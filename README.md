@@ -49,6 +49,3 @@
 <img data-importer="snake" src="https://raw.githubusercontent.com/ElliotTokisaki/ElliotTokisaki/snake-output/snake.svg" alt="Snake animation" />
 
 ###
-
-
-melhore esse ngc
